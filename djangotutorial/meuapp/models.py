@@ -10,5 +10,7 @@ class Livro(models.Model):
 
     def __str__(self):
         return f"{self.titulo}|{self.autor}|{self.editora}|{self.ano}|{self.genero}"
+
+
     
 
