@@ -17,7 +17,7 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import include, path
 
-
+#VAI INCLUIR AS URLS DE OUTRAS APLICAÇÕES
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include("meuapp.appurls")),
